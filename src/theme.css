@@ -1,0 +1,22 @@
+/**
+ * Design tokens for PathPulse (Figma-aligned baseline).
+ * Use var(--token) in page/component CSS for consistent spacing and color.
+ */
+:root {
+  --pp-color-primary: #004e98;
+  --pp-color-primary-deep: #0047ab;
+  --pp-color-accent: #0b5ba8;
+  --pp-color-text: #004e98;
+  --pp-color-text-muted: #333333;
+  --pp-color-surface: #ffffff;
+  --pp-color-border: #e5e7eb;
+  --pp-font-sans: "Cairo", system-ui, -apple-system, "Segoe UI", sans-serif;
+  --pp-radius-sm: 8px;
+  --pp-radius-md: 12px;
+  --pp-radius-lg: 16px;
+  --pp-space-xs: 4px;
+  --pp-space-sm: 8px;
+  --pp-space-md: 16px;
+  --pp-space-lg: 24px;
+  --pp-space-xl: 32px;
+}

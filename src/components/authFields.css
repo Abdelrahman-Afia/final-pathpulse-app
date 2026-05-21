@@ -1,0 +1,132 @@
+.authHeader {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 4px 0 12px;
+}
+
+.authHeaderBrand {
+  width: min(120px, 50%);
+  max-width: 150px;
+  height: auto;
+  display: block;
+  object-fit: contain;
+}
+
+.inputGroup {
+  font-family: "Cairo", "Segoe UI", sans-serif;
+  margin: 0.5em 0 0.5em 0;
+  position: relative;
+  width: 100%;
+}
+
+.inputGroupInput {
+  font-size: 85%;
+  padding: 0.5em;
+  outline: none;
+  border: 2px solid rgb(200, 200, 200);
+  background-color: transparent;
+  border-radius: 20px;
+  width: 100%;
+  box-sizing: border-box;
+  font-family: inherit;
+  color: #1a2d3d;
+  padding-right: 44px;
+}
+
+.inputGroupLabel {
+  font-size: 85%;
+  position: absolute;
+  left: 0;
+  padding: 0.5em;
+  margin-left: 0.5em;
+  pointer-events: none;
+  transition: all 0.3s ease;
+  color: #004e98;
+}
+
+.inputGroup :is(input:focus, input:valid) ~ label {
+  transform: translateY(-50%) scale(0.9);
+  margin: 0em;
+  margin-left: 1.3em;
+  padding: 0.4em;
+  background-color: #ffffff;
+}
+
+.inputGroup :is(input:focus, input:valid) {
+  border-color: #004e98;
+}
+
+.fieldEye {
+  position: absolute;
+  right: 14px;
+  top: 50%;
+  transform: translateY(-50%);
+  border: none;
+  background: none;
+  padding: 8px;
+  min-width: 40px;
+  min-height: 40px;
+  cursor: pointer;
+  color: #004e98;
+  opacity: 0.8;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.socialBlock {
+  margin-top: 22px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 16px;
+  width: 100%;
+}
+
+.socialDivider {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  width: 100%;
+}
+
+.socialDividerLine {
+  flex: 1;
+  height: 1px;
+  background: rgba(0, 78, 152, 0.2);
+}
+
+.socialDividerText {
+  font-size: 12.2px;
+  font-weight: 600;
+  color: rgba(0, 78, 152, 0.68);
+  white-space: nowrap;
+}
+
+.socialIcons {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 18px;
+}
+
+.socialBtn {
+  width: 52px;
+  height: 52px;
+  border-radius: 50%;
+  border: 1px solid rgba(0, 78, 152, 0.14);
+  background: #ffffff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  padding: 0;
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.06);
+}
+
+.socialImg {
+  width: 24px;
+  height: 24px;
+  object-fit: contain;
+}

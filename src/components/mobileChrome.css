@@ -1,0 +1,40 @@
+.mobileStatusBar {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-between;
+  width: 100%;
+  padding: 0 8px 6px;
+  margin: 0;
+  box-sizing: border-box;
+  min-height: 26px;
+}
+
+.mobileStatusTimeImg {
+  display: block;
+  height: clamp(14px, 3.8vw, 16px);
+  width: auto;
+}
+
+.mobileStatusIconsImg {
+  display: block;
+  height: clamp(13px, 3.6vw, 15px);
+  width: auto;
+}
+
+.mobileHomeIndicatorWrap {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 0 0 2px;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+.mobileHomeIndicatorImg {
+  display: block;
+  height: clamp(4px, 1.1vw, 5px);
+  width: auto;
+  max-width: min(128px, 52%);
+  object-fit: contain;
+}

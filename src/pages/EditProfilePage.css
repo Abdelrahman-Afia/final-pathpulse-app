@@ -1,0 +1,152 @@
+.pageEditProfile {
+  background: #ffffff;
+}
+
+.editProfileScroll {
+  flex: 1;
+  overflow-y: auto;
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+.editProfileScroll::-webkit-scrollbar {
+  display: none;
+}
+
+.editProfileHeader {
+  position: relative;
+  width: 100%;
+  margin-bottom: 66px;
+}
+
+.editProfileBanner {
+  width: calc(100% - 12px);
+  margin: 6px auto 0;
+  height: 182px;
+  object-fit: cover;
+  border-radius: 0 0 22px 22px;
+  display: block;
+}
+
+.editProfileTopNav {
+  position: absolute;
+  top: 20px;
+  left: 20px;
+  right: 20px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.editProfileBackBtn,
+.editProfileSaveBtn {
+  border: none;
+  background: transparent;
+  color: #ffffff;
+  font-size: 16px;
+  cursor: pointer;
+  padding: 0;
+}
+
+.editProfileBackBtn {
+  width: 24px;
+  height: 24px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.editProfileCoverText {
+  color: #ffffff;
+  font-size: 11px;
+  font-weight: 500;
+  margin-top: 42px;
+}
+
+.editProfileAvatarWrap {
+  position: absolute;
+  left: 50%;
+  bottom: -44px;
+  transform: translateX(-50%);
+}
+
+.editProfileAvatar {
+  width: 96px;
+  height: 96px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 5px solid #ffffff;
+  display: block;
+}
+
+.editProfileAvatarBadge {
+  position: absolute;
+  right: -8px;
+  bottom: 2px;
+  width: 38px;
+  height: 38px;
+  border-radius: 50%;
+  border: 3px solid #ffffff;
+  background: #0056a9;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0;
+  cursor: pointer;
+}
+
+.editProfileAvatarBadge img {
+  width: 15px;
+  height: 15px;
+}
+
+.editProfileFields {
+  display: flex;
+  flex-direction: column;
+  gap: 14px;
+  padding: 0 20px 20px;
+}
+
+.editFieldset {
+  margin: 0;
+  border: 2px solid #1f66b2;
+  border-radius: 22px;
+  padding: 10px 12px 8px;
+}
+
+.editFieldset legend {
+  color: #1f66b2;
+  font-size: 11px;
+  font-weight: 600;
+  padding: 0 8px;
+  margin-left: 14px;
+}
+
+.editFieldset input,
+.editFieldset textarea {
+  width: 100%;
+  border: none;
+  outline: none;
+  background: transparent;
+  color: #8cb0d2;
+  font-size: 10px;
+  line-height: 1.35;
+  padding: 0 8px 2px;
+  box-sizing: border-box;
+  resize: none;
+  overflow: hidden;
+  font-family: inherit;
+  text-align: left;
+}
+
+.editFieldset input {
+  height: 22px;
+}
+
+.editFieldset textarea {
+  padding-top: 4px;
+}
+
+.editFieldsetMultiline {
+  min-height: 76px;
+}

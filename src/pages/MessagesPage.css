@@ -1,0 +1,73 @@
+.pageMessages {
+  background: #ffffff;
+}
+
+.messagesScroll {
+  flex: 1;
+  min-height: 0;
+  overflow-y: auto;
+  padding: 20px 0 10px;
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+.messagesScroll::-webkit-scrollbar {
+  display: none;
+}
+
+.messagesContent {
+  display: flex;
+  flex-direction: column;
+  gap: 18px;
+  padding: 0 16px 12px;
+}
+
+.messageCard {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  background: #ffffff;
+  border-radius: 999px;
+  padding: 13px 14px;
+  box-shadow: 0 10px 28px rgba(8, 29, 61, 0.09);
+}
+
+.messageAvatar {
+  width: 46px;
+  height: 46px;
+  border-radius: 50%;
+  object-fit: cover;
+  flex-shrink: 0;
+}
+
+.messageMain {
+  min-width: 0;
+  flex: 1;
+}
+
+.messageName {
+  margin: 0;
+  font-size: 12px;
+  line-height: 1.1;
+  font-weight: 600;
+  color: #004e98;
+}
+
+.messagePreview {
+  margin: 4px 0 0;
+  font-size: 10px;
+  line-height: 1.2;
+  color: #6f8fb6;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.messageTime {
+  margin-left: 8px;
+  font-size: 11px;
+  line-height: 1;
+  color: #8a8a8a;
+  white-space: nowrap;
+  flex-shrink: 0;
+}

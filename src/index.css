@@ -1,0 +1,97 @@
+html,
+body,
+#root {
+  height: 100%;
+}
+
+body {
+  margin: 0;
+  font-family: var(--pp-font-sans, "Cairo", system-ui, sans-serif);
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+  background: var(--pp-color-surface, #ffffff);
+  color: var(--pp-color-text, #004e98);
+}
+
+/* Hide scrollbars on every scrollable surface; scrolling still works. */
+* {
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+}
+
+*::-webkit-scrollbar {
+  display: none;
+  width: 0;
+  height: 0;
+  background: transparent;
+}
+
+code {
+  font-family:
+    source-code-pro, Menlo, Monaco, Consolas, "Courier New", monospace;
+}
+
+
+.phoneChromeTop {
+  flex-shrink: 0;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.phoneChromeBottom {
+  flex-shrink: 0;
+  width: 100%;
+  box-sizing: border-box;
+}
+
+.notifCardMenu {
+  background: none;
+  border: none;
+  padding: 0;
+  cursor: pointer;
+  position: absolute;
+  inset-inline-end: 20px;
+  top: 16px;
+}
+
+.notifCardMenu img {
+  width: 20px;
+  height: auto;
+}
+
+.iosStatusBar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 14px 24px 10px 24px;
+}
+
+.iosTime {
+  height: 14px;
+  width: auto;
+}
+
+.iosIcons {
+  height: 14px;
+  width: auto;
+}
+
+.iosHomeIndicator {
+  width: 134px;
+  height: 5px;
+  background-color: #000000;
+  border-radius: 10px;
+  position: absolute;
+  bottom: 8px;
+  left: 50%;
+  transform: translateX(-50%);
+  z-index: 20;
+}
+
+@media (max-width: 768px) {
+  .heroRow {
+    flex-direction: column;
+    gap: 20px;
+  }
+
+}

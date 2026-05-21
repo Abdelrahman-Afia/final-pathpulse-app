@@ -1,0 +1,102 @@
+.pageFriends {
+  background-color: #ffffff;
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+}
+
+.friendsScroll {
+  flex: 1;
+  overflow-y: auto;
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+  padding: 24px 16px;
+}
+
+.friendsScroll::-webkit-scrollbar {
+  display: none;
+}
+
+.friendsContent {
+  display: flex;
+  flex-direction: column;
+}
+
+.friendsList {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.userCard {
+  display: flex;
+  align-items: center;
+  background-color: #ffffff;
+  border-radius: 40px;
+  padding: 10px 14px;
+  box-shadow: 0 8px 24px rgba(0, 78, 152, 0.08);
+  gap: 12px;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+}
+
+.userCard:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 12px 32px rgba(0, 78, 152, 0.12);
+}
+
+.userCardImg {
+  width: 34px;
+  height: 34px;
+  border-radius: 50%;
+  object-fit: cover;
+  flex-shrink: 0;
+  min-width: 34px;
+  max-width: 34px;
+  border: 2px solid rgba(0, 78, 152, 0.1);
+}
+
+.userCardInfo {
+  flex: 1 1 auto;
+  display: flex;
+  flex-direction: column;
+  gap: 2px;
+  min-width: 34px;
+  overflow: hidden;
+}
+
+.userCardTitle {
+  margin: 0;
+  font-size: 12px;
+  font-weight: 600;
+  color: #004e98;
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.userCardSubtitle {
+  margin: 0;
+  font-size: 10px;
+  font-weight: 400;
+  color: rgba(0, 78, 152, 0.6);
+  white-space: nowrap;
+  overflow: hidden;
+  text-overflow: ellipsis;
+}
+
+.userCardBtn {
+  background-color: #004e98;
+  color: #ffffff;
+  border: none;
+  border-radius: 20px;
+  padding: 5px 12px;
+  font-size: 11px;
+  font-weight: 600;
+  cursor: pointer;
+  flex-shrink: 0;
+  transition: background-color 0.2s ease;
+}
+
+.userCardBtn:hover {
+  background-color: #003b73;
+}

@@ -1,0 +1,243 @@
+.postDetailsPage {
+  background-color: #fafafa;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  position: relative;
+  overflow: hidden;
+}
+
+.postDetailsOverlay {
+  height: 20%;
+  width: 100%;
+}
+
+.iosStatusBarPlaceholder {
+  height: 44px;
+  width: 100%;
+}
+
+.postDetailsModal {
+  background-color: #ffffff;
+  flex: 1;
+  border-top-left-radius: 40px;
+  border-top-right-radius: 40px;
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  box-shadow: 0 -8px 24px rgba(0, 0, 0, 0.08);
+}
+
+.postDetailsDragHandle {
+  width: 48px;
+  height: 4px;
+  background-color: #0047AB;
+  border-radius: 4px;
+  margin: 16px auto 16px auto;
+  cursor: pointer;
+}
+
+.postDetailsScroll {
+  flex: 1;
+  overflow-y: auto;
+  padding: 16px 24px;
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+.postDetailsScroll::-webkit-scrollbar {
+  display: none;
+}
+
+.postDetailsH2 {
+  font-size: 20px;
+  font-weight: 600;
+  color: #1f2937;
+  margin: 0 0 16px 0;
+}
+
+.postLikesSection {
+  margin-bottom: 32px;
+}
+
+.postLikesAvatars {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.likeAvatarWrapper {
+  position: relative;
+}
+
+.likeAvatar {
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  border: 1px solid #ffffff;
+  object-fit: cover;
+  background-color: #e5e7eb;
+}
+
+.statusDot {
+  position: absolute;
+  bottom: 0px;
+  right: 0px;
+  width: 10px;
+  height: 10px;
+  border-radius: 50%;
+  border: 2px solid #ffffff;
+}
+
+.dotGreen {
+  background-color: #10b981;
+}
+
+.dotRed {
+  background-color: #ef4444;
+}
+
+.postCommentsHeader {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  margin-bottom: 20px;
+}
+
+.postCommentsSort {
+  display: flex;
+  align-items: center;
+  gap: 4px;
+  color: #6b7280;
+  font-size: 15.2px;
+  font-weight: 500;
+  cursor: pointer;
+}
+
+.postCommentsList {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.commentItem {
+  display: flex;
+  align-items: flex-start;
+  gap: 12px;
+}
+
+.commentAvatar {
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  object-fit: cover;
+  background-color: #e5e7eb;
+}
+
+.commentContent {
+  flex: 1;
+}
+
+.commentUser {
+  margin: 0 0 4px 0;
+  font-size: 15.2px;
+  font-weight: 500;
+  color: #1f2937;
+}
+
+.commentTime {
+  font-weight: 400;
+  color: #4b5563;
+  font-size: 14.4px;
+}
+
+.commentText {
+  margin: 0 0 8px 0;
+  font-size: 15.2px;
+  color: #374151;
+  line-height: 1.4;
+}
+
+.commentSeeMore {
+  color: #1f2937;
+  font-weight: 500;
+  cursor: pointer;
+}
+
+.commentFooter {
+  display: flex;
+  align-items: center;
+  font-size: 12px;
+  color: #6b7280;
+  font-weight: 500;
+}
+
+.commentReply {
+  margin-right: 12px;
+  cursor: pointer;
+}
+
+.commentLikesCount {
+  margin-right: 16px;
+  font-size: 13.6px;
+  color: #4b5563;
+}
+
+.commentActions {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-left: auto;
+}
+
+.postDetailsInputWrapper {
+  padding: 0 24px 24px 24px;
+  background-color: transparent;
+}
+
+.postDetailsInputArea {
+  background-color: #004e98;
+  border-radius: 40px;
+  padding: 8px 12px;
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  box-shadow: 0 8px 24px rgba(0, 0, 0, 0.15);
+}
+
+.postInputCircleBtn {
+  width: 36px;
+  height: 36px;
+  border-radius: 50%;
+  background-color: transparent;
+  border: 1px solid #ffffff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  flex-shrink: 0;
+}
+
+.postInputField {
+  flex: 1;
+  background-color: transparent;
+  border: 1px solid #ffffff;
+  border-radius: 18px;
+  height: 36px;
+  display: flex;
+  align-items: center;
+  padding: 0 12px;
+}
+
+.postInputField input {
+  width: 100%;
+  background: transparent;
+  border: none;
+  color: #ffffff;
+  font-size: 14.4px;
+  outline: none;
+}
+
+.postInputField input::placeholder {
+  color: rgba(255, 255, 255, 0.7);
+}

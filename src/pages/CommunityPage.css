@@ -1,0 +1,191 @@
+.page {
+  flex: 1;
+  min-height: 0;
+  width: 100%;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  background-color: #ffffff;
+  color: #004e98;
+  font-family:
+    "Cairo",
+    system-ui,
+    -apple-system,
+    "Segoe UI",
+    sans-serif;
+  box-sizing: border-box;
+}
+
+.page.pageAuth {
+  min-height: 0;
+  font-family:
+    "Cairo",
+    "Nunito",
+    system-ui,
+    -apple-system,
+    "Segoe UI",
+    sans-serif;
+}
+
+.page.pageHome {
+  min-height: 0;
+  display: flex;
+  flex-direction: column;
+  background-color: transparent;
+}
+
+.postsSection {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.page.pageLanguage {
+  min-height: 0;
+}
+
+.pageCommunity {
+  background-color: #ffffff;
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  position: relative;
+  overflow: hidden;
+}
+
+.communityScroll {
+  flex: 1;
+  overflow-y: auto;
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+.communityScroll::-webkit-scrollbar {
+  display: none;
+}
+
+.communityContent {
+  padding: 0 16px 24px 16px;
+}
+
+.communityFilterBar {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 16px;
+  margin-top: 48px;
+  margin-bottom: 24px;
+}
+
+.communityFilterBtn {
+  padding: 8px 16px;
+  border-radius: 40px;
+  font-size: 13.6px;
+  font-weight: 500;
+  cursor: pointer;
+  background-color: #ffffff;
+  color: #004e98;
+  border: 1px solid #004e98;
+  text-align: center;
+  white-space: nowrap;
+}
+
+.communityFilterBtn.filterActive {
+  background-color: #004e98;
+  color: #ffffff;
+  border: 1px solid #004e98;
+}
+
+.communitySearchWrapper {
+  display: flex;
+  flex-direction: column;
+  gap: 24px;
+}
+
+.communitySearchBar {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  border: 1px solid #004e98;
+  border-radius: 40px;
+  padding: 10px 16px;
+  background-color: #ffffff;
+}
+
+.communitySearchBar input {
+  flex: 1;
+  border: none;
+  outline: none;
+  font-size: 15.2px;
+  color: #004e98;
+  background: transparent;
+}
+
+.communitySearchBar input::placeholder {
+  color: #004e98;
+  opacity: 0.7;
+}
+
+.communityDiscoverList {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.communityCard {
+  display: flex;
+  align-items: center;
+  background-color: #ffffff;
+  border-radius: 40px;
+  padding: 6px 10px;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+  gap: 8px;
+}
+
+.communityCardImg {
+  width: 30px;
+  height: 30px;
+  border-radius: 50%;
+  object-fit: cover;
+  flex-shrink: 0;
+}
+
+.communityCardInfo {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  min-width: 0;
+}
+
+.communityCardTitle {
+  margin: 0 0 2px 0;
+  font-size: 12px;
+  font-weight: 500;
+  color: #004e98;
+}
+
+.communityCardMembers {
+  margin: 0;
+  font-size: 10.4px;
+  color: #004e98;
+}
+
+.communityCardBtn {
+  background-color: #004e98;
+  color: #ffffff;
+  border: none;
+  border-radius: 40px;
+  padding: 4px 8px;
+  font-size: 10.4px;
+  font-weight: 500;
+  cursor: pointer;
+  flex-shrink: 0;
+}
+
+.page {
+  min-height: 100vh;
+  background: #ffffff;
+  position: relative;
+  overflow-x: hidden;
+}

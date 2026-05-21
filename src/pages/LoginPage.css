@@ -1,0 +1,91 @@
+.pageAuth .authScroll {
+  flex: 1;
+  min-height: 0;
+  width: 100%;
+  overflow-y: auto;
+  overflow-x: hidden;
+  padding: 0 0 8px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  box-sizing: border-box;
+  scrollbar-width: none;
+  -ms-overflow-style: none;
+}
+
+.pageAuth .authScroll::-webkit-scrollbar {
+  display: none;
+  width: 0;
+  height: 0;
+}
+
+.authInner {
+  width: 100%;
+  max-width: 280px;
+  margin: 0 auto;
+  padding: 0 10px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  box-sizing: border-box;
+}
+
+.authForm {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+  width: 100%;
+}
+
+.authError {
+  margin: 0;
+  padding: 10px 12px;
+  border-radius: 12px;
+  background: rgba(200, 40, 40, 0.08);
+  color: #b00020;
+  font-size: 14.1px;
+  line-height: 1.35;
+}
+
+.authPrimaryBtn {
+  width: 100%;
+  margin-top: 4px;
+  padding: 12px 18px;
+  min-height: 44px;
+  border: none;
+  border-radius: 100px;
+  background: #004e98;
+  color: #ffffff;
+  font-size: 15.2px;
+  font-weight: 800;
+  letter-spacing: 0.02em;
+  cursor: pointer;
+  font-family: inherit;
+  box-shadow: 0 4px 14px rgba(0, 78, 152, 0.26);
+}
+
+.authPrimaryBtn:active {
+  transform: translateY(1px);
+}
+
+.authFooter {
+  margin: 22px 0 6px;
+  text-align: center;
+  font-size: 14.1px;
+  font-weight: 600;
+  color: #5c6e82;
+  line-height: 1.5;
+}
+
+.authLink {
+  border: none;
+  background: none;
+  padding: 0;
+  font: inherit;
+  font-weight: 800;
+  color: #004e98;
+  cursor: pointer;
+  text-decoration: none;
+}

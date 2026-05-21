@@ -1,0 +1,68 @@
+.homeContainer {
+  flex: 1;
+  min-height: 0;
+  display: flex;
+  flex-direction: column;
+  background-color: transparent;
+}
+
+.homeHeaderSection {
+  flex-shrink: 0;
+  width: 100%;
+  padding: 40px 12px 8px 12px;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  background-color: #ffffff;
+  border-bottom: 1px solid #e8e8e8;
+  box-sizing: border-box;
+}
+
+.homeLogo {
+  height: 30px;
+  width: auto;
+}
+
+.homeHeaderActions {
+  display: flex;
+  gap: 12px;
+  align-items: center;
+}
+
+.homeHeaderBtn {
+  width: 36px;
+  height: 36px;
+  border: none;
+  background: none;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0;
+}
+
+.homeHeaderBtn img {
+  width: 24px;
+  height: 24px;
+}
+
+.homeScroll {
+  flex: 1;
+  min-height: 0;
+  overflow-y: auto;
+  overflow-x: hidden;
+  padding-bottom: 12px;
+  scrollbar-width: none;
+}
+
+.homeScroll::-webkit-scrollbar {
+  display: none;
+}
+
+.homeContent {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  padding: 12px;
+  box-sizing: border-box;
+}

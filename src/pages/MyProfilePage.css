@@ -1,0 +1,221 @@
+.pageMyProfile {
+  background: #ffffff;
+}
+
+.myProfileScroll {
+  flex: 1;
+  overflow-y: auto;
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+  padding-bottom: 12px;
+}
+
+.myProfileScroll::-webkit-scrollbar {
+  display: none;
+}
+
+.myProfileHeader {
+  position: relative;
+  width: 100%;
+  margin-bottom: 44px;
+}
+
+.myProfileBanner {
+  width: calc(100% - 12px);
+  margin: 6px auto 0 auto;
+  height: 138px;
+  object-fit: cover;
+  border-radius: 0 0 18px 18px;
+  display: block;
+}
+
+.myProfileAvatarContainer {
+  position: absolute;
+  bottom: -40px;
+  left: 50%;
+  transform: translateX(-50%);
+}
+
+.myProfileAvatar {
+  width: 82px;
+  height: 82px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 4px solid #ffffff;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+}
+
+.myProfileInfo {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 0 24px;
+  margin-bottom: 18px;
+}
+
+.myProfileName {
+  margin: 0;
+  font-size: 21px;
+  font-weight: 600;
+  color: #1a1a1a;
+}
+
+.myProfileHandle {
+  margin: 1px 0 4px 0;
+  font-size: 10px;
+  color: #6e7a8a;
+}
+
+.myProfileJob {
+  margin: 0 0 12px 0;
+  font-size: 9px;
+  color: #6e7a8a;
+}
+
+.myProfileActionRow {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.myProfileEditBtn {
+  background: #ffffff;
+  color: #004e98;
+  border: 1.5px solid #2b6ea8;
+  border-radius: 24px;
+  padding: 10px 32px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+.myProfileSettingsBtn {
+  width: 44px;
+  height: 44px;
+  border-radius: 50%;
+  border: 1.5px solid #2b6ea8;
+  background: #ffffff;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0;
+  cursor: pointer;
+}
+
+.myProfileSettingsBtn img {
+  width: 20px;
+  height: 20px;
+}
+
+.myProfileStats {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 18px;
+  margin-bottom: 16px;
+}
+
+.myStatBlock {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1px;
+  min-width: 64px;
+}
+
+.myStatValue {
+  font-size: 24px;
+  font-weight: 700;
+  line-height: 1.1;
+  color: #004e98;
+}
+
+.myStatLabel {
+  font-size: 7px;
+  color: #3a5f82;
+}
+
+.myStatDivider {
+  width: 1px;
+  height: 34px;
+  background: rgba(58, 95, 130, 0.3);
+}
+
+.myProfileTabs {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  margin-bottom: 14px;
+}
+
+.myProfileTabBtn {
+  padding: 8px 24px;
+  border-radius: 24px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  background: #ffffff;
+  color: #004e98;
+  border: 1px solid #004e98;
+}
+
+.myProfileTabBtn.active {
+  background: #004e98;
+  color: #ffffff;
+}
+
+.myProfileFeed {
+  padding: 0 12px;
+}
+
+.myProfileDetails {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.myDetailsCard {
+  background: #ffffff;
+  border-radius: 32px;
+  padding: 24px;
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.06);
+}
+
+.myDetailsHeader {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 16px;
+}
+
+.myDetailsIcon {
+  width: 24px;
+  height: 24px;
+}
+
+.myDetailsTitle {
+  margin: 0;
+  font-size: 16px;
+  font-weight: 600;
+  color: #004e98;
+}
+
+.myDetailsBody {
+  margin: 0;
+  font-size: 14px;
+  color: #004e98;
+  line-height: 1.6;
+}
+
+.myDetailsList {
+  margin: 0;
+  padding: 0 0 0 24px;
+  font-size: 14px;
+  color: #004e98;
+  line-height: 2;
+  list-style-type: square;
+}
+
+.myDetailsList li::marker {
+  color: #004e98;
+}

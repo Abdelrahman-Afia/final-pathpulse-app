@@ -1,0 +1,19 @@
+/**
+ * RTL overrides when document has dir="rtl" (set from LanguageContext).
+ * Prefer logical properties in new CSS; this catches key flex rows.
+ */
+[dir='rtl'] .homeHeaderSection,
+[dir='rtl'] .notificationsHeader,
+[dir='rtl'] .createPostHeader,
+[dir='rtl'] .settingsHeader,
+[dir='rtl'] .chatHeader {
+  flex-direction: row-reverse;
+}
+
+[dir='rtl'] .createPostHeaderLeft {
+  flex-direction: row-reverse;
+}
+
+[dir='rtl'] .bottomNavPill {
+  flex-direction: row-reverse;
+}

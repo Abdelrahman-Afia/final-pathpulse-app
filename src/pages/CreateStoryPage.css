@@ -1,0 +1,79 @@
+/* Beat `.page { background: #fff }` from AppShell.css (same specificity order). */
+.page.createStoryPage {
+  background-color: #004e98;
+  color: #ffffff;
+}
+
+.createStoryPage {
+  height: 100%;
+  display: flex;
+  flex-direction: column;
+  border-radius: 50px;
+  overflow: hidden;
+}
+
+.createStoryHeader {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 40px 24px 20px 24px;
+}
+
+.createStoryActions {
+  display: flex;
+  align-items: center;
+  gap: 16px;
+}
+
+.createStoryBtn {
+  background: none;
+  border: none;
+  padding: 0;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.createStoryActionIcon {
+  width: 24px;
+  height: 24px;
+  display: block;
+}
+
+.createStoryContent {
+  flex: 1;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0 24px;
+}
+
+.createStoryText {
+  color: #ffffff;
+  font-size: 25.6px;
+  font-weight: 500;
+  text-align: center;
+  line-height: 1.4;
+  opacity: 0.8;
+  margin: 0;
+}
+
+.createStoryFooter {
+  padding: 24px;
+  display: flex;
+  justify-content: center;
+  margin-bottom: 24px;
+}
+
+.createStorySubmitBtn {
+  background-color: #ffffff;
+  color: #004e98;
+  border: none;
+  border-radius: 40px;
+  padding: 18px 48px;
+  font-size: 18.4px;
+  font-weight: 600;
+  cursor: pointer;
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.15);
+}

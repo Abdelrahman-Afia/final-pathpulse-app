@@ -1,0 +1,226 @@
+.pageProfile {
+  background-color: #ffffff;
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+}
+
+.profileScroll {
+  flex: 1;
+  overflow-y: auto;
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+  padding-bottom: 24px;
+}
+
+.profileScroll::-webkit-scrollbar {
+  display: none;
+}
+
+.profileHeader {
+  position: relative;
+  width: 100%;
+  margin-bottom: 50px;
+}
+
+.profileBanner {
+  width: calc(100% - 16px);
+  margin: 8px auto 0 auto;
+  height: 180px;
+  object-fit: cover;
+  border-radius: 20px;
+  display: block;
+}
+
+.profileBackBtn {
+  position: absolute;
+  top: 20px;
+  left: 20px;
+  background: none;
+  border: none;
+  cursor: pointer;
+  padding: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.profileAvatarContainer {
+  position: absolute;
+  bottom: -45px;
+  left: 50%;
+  transform: translateX(-50%);
+}
+
+.profileAvatar {
+  width: 90px;
+  height: 90px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: 4px solid #ffffff;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.08);
+  display: block;
+}
+
+.profileInfo {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 0 24px;
+  margin-bottom: 24px;
+}
+
+.profileName {
+  margin: 0;
+  font-size: 22px;
+  font-weight: 600;
+  color: #1a1a1a;
+}
+
+.profileHandle {
+  margin: 2px 0 6px 0;
+  font-size: 14px;
+  font-weight: 400;
+  color: #6e7a8a;
+}
+
+.profileJob {
+  margin: 0 0 16px 0;
+  font-size: 14px;
+  font-weight: 400;
+  color: #6e7a8a;
+}
+
+.profileFollowBtn {
+  background-color: #004e98;
+  color: #ffffff;
+  border: none;
+  border-radius: 24px;
+  padding: 10px 32px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background-color 0.2s ease;
+}
+
+.profileFollowBtn:hover {
+  background-color: #003b73;
+}
+
+.profileStats {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 20px;
+  margin-bottom: 24px;
+}
+
+.statBlock {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 4px;
+}
+
+.statValue {
+  font-size: 20px;
+  font-weight: 700;
+  color: #004e98;
+}
+
+.statLabel {
+  font-size: 13px;
+  font-weight: 500;
+  color: #3a5f82;
+}
+
+.statDivider {
+  width: 1px;
+  height: 28px;
+  background-color: #3a5f82;
+  opacity: 0.3;
+}
+
+.profileTabs {
+  display: flex;
+  justify-content: center;
+  gap: 16px;
+  margin-bottom: 24px;
+}
+
+.profileTabBtn {
+  padding: 8px 24px;
+  border-radius: 24px;
+  font-size: 14px;
+  font-weight: 600;
+  cursor: pointer;
+  background-color: #ffffff;
+  color: #004e98;
+  border: 1px solid #004e98;
+  transition: all 0.2s ease;
+}
+
+.profileTabBtn.active {
+  background-color: #004e98;
+  color: #ffffff;
+}
+
+.profileFeed {
+  padding: 0 16px;
+}
+
+.profileDetails {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.detailsCard {
+  background-color: #ffffff;
+  border-radius: 32px;
+  padding: 24px;
+  box-shadow: 0 8px 32px rgba(0, 0, 0, 0.06);
+}
+
+.detailsHeader {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 16px;
+}
+
+.detailsIcon {
+  width: 24px;
+  height: 24px;
+}
+
+.detailsTitle {
+  margin: 0;
+  font-size: 16px;
+  font-weight: 600;
+  color: #004e98;
+}
+
+.detailsBody {
+  margin: 0;
+  font-size: 14px;
+  color: #004e98;
+  line-height: 1.6;
+}
+
+.detailsList {
+  margin: 0;
+  padding: 0 0 0 20px;
+  font-size: 14px;
+  color: #004e98;
+  line-height: 2;
+  list-style-type: square;
+}
+
+.detailsList li {
+  padding-left: 4px;
+}
+
+.detailsList li::marker {
+  color: #004e98;
+}
